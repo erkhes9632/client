@@ -1,12 +1,14 @@
-import Test from "../_components/testcomponent";
+import { useState } from "react";
 
-export default function Home() {
+function Counter() {
+  const [count, setCount] = useState(0);
+
   return (
     <div>
-      <div>Hello All !!!!!!!</div>
-      <Test num={555} word="Hello!!! World" />
-      <Test num={777} word="Hello!!! World" />
-      <Test num={588855} word="Hello!!! World" />
+      <p>Тоолуур: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Нэмэх</button>
     </div>
   );
 }
+
+export default Counter;

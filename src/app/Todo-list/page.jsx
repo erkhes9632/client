@@ -12,15 +12,6 @@ const page = () => {
 
   const handleSubmit = () => {
     if (inputValue === "") return "";
-
-    if( ){
- setLists(
-      Lists.filter((list) => {
-        return list.id !== id;
-      })
-    );
-    }
-
     setLists([...Lists, { task: inputValue, id: Date.now() }]);
     setInputValue("");
   };
@@ -56,12 +47,6 @@ const page = () => {
               <span className="text-lg" key={index}>
                 {value.task}
               </span>
-              <button
-                className="border-2 w-20 rounded-full bg-cyan-400"
-                onClick={() => handleSubmit(value.id)}
-              >
-                Edit
-              </button>
               <button
                 className="border-2 w-20 rounded-full bg-red-500"
                 onClick={() => Deletelist(value.id)}
